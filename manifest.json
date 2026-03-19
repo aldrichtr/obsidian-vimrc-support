@@ -1,10 +1,11 @@
+// vim: ft=jsonc
 {
   "id": "obsidian-vimrc-support",
-  "name": "Vimrc Support",
-  "version": "0.10.2",
-  "description": "Auto-load a startup file with Obsidian Vim commands.",
-  "minAppVersion": "0.15.3",
-  "author": "esm",
-  "authorUrl": "",
+  "name": "Obsidian Vimrc Support Plugin",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "A refresh of the excellent obsidian plugin by the same name",
+  "author": "Timothy R. Aldrich",
+  "authorUrl": "https://github.com/aldrichtr",
   "isDesktopOnly": false
 }

@@ -1,0 +1,19 @@
+{
+  "settings": {},
+  "folders": [
+    {
+      "name": "vimrc-plugin",
+      "path": "T:\\projects\\obsidian-vimrc-support"
+    }
+],
+"tasks": {
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "compile",
+            "type": "shell",
+            "command": ["clj", "-M:shadow-cljs", "compile", ":app"]
+        }
+    ]
+}
+}
